@@ -18,6 +18,7 @@ IUSE="anthy +gpl3 libchewing libhangul libpinyin"
 
 # slot op: Uses Qt6::GuiPrivate for qxkbcommon_p.h
 COMMON_DEPEND="
+	>=dev-libs/kemoji-0.1:=[qml]
 	dev-libs/wayland
 	>=dev-qt/qtbase-${QTMIN}:6=[gui,wayland]
 	>=dev-qt/qtdeclarative-${QTMIN}:6
@@ -25,6 +26,7 @@ COMMON_DEPEND="
 	>=kde-frameworks/kconfig-${KFMIN}:6
 	>=kde-frameworks/kcoreaddons-${KFMIN}:6
 	>=kde-frameworks/kcrash-${KFMIN}:6
+	>=kde-frameworks/kguiaddons-${KFMIN}:6
 	>=kde-frameworks/ki18n-${KFMIN}:6
 	>=kde-frameworks/kpackage-${KFMIN}:6
 	>=kde-plasma/libplasma-${KDE_CATV}:6=
