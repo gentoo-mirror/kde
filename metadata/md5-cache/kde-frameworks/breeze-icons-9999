@@ -1,6 +1,6 @@
-BDEPEND=|| ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) || ( ( dev-lang/python:3.15 dev-python/lxml[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/lxml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/lxml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/lxml[python_targets_python3_12(-)] ) ) >=dev-qt/qtbase-6.9.0:6 >=kde-frameworks/extra-cmake-modules-9999:* test? ( app-misc/fdupes ) app-alternatives/ninja >=dev-build/cmake-3.31.9-r1 >=dev-vcs/git-1.8.2.1[curl]
+BDEPEND=|| ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) || ( ( dev-lang/python:3.15 dev-python/lxml[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/lxml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/lxml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/lxml[python_targets_python3_12(-)] ) ) >=dev-qt/qtbase-6.10.1:6 >=kde-frameworks/extra-cmake-modules-9999:* test? ( app-misc/fdupes ) app-alternatives/ninja >=dev-build/cmake-3.31.9-r1 >=dev-vcs/git-1.8.2.1[curl]
 DEFINED_PHASES=compile configure info install nofetch postinst postrm preinst prepare setup test unpack
-DEPEND=>=dev-qt/qtbase-6.9.0:6[gui]
+DEPEND=>=dev-qt/qtbase-6.10.1:6[gui]
 DESCRIPTION=Breeze SVG icon theme
 EAPI=8
 HOMEPAGE=https://develop.kde.org/products/frameworks/
@@ -9,8 +9,8 @@ INHERIT=cmake frameworks.kde.org python-any-r1 xdg
 IUSE=test
 LICENSE=LGPL-3
 PROPERTIES=live
-RDEPEND=>=dev-qt/qtbase-6.9.0:6[gui] !kde-frameworks/breeze-icons:5 !kde-frameworks/breeze-icons-rcc:5 !kde-frameworks/breeze-icons-rcc:6
+RDEPEND=>=dev-qt/qtbase-6.10.1:6[gui] !kde-frameworks/breeze-icons:5 !kde-frameworks/breeze-icons-rcc:5 !kde-frameworks/breeze-icons-rcc:6
 RESTRICT=!test? ( test )
 SLOT=6/9999
 _eclasses_=cmake-utils	2f2c1f4656e935823f34077269b42a3e	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	flag-o-matic	fd3558f73f6503093adee69adf41020d	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	ninja-utils	d063ea1900a793f93eb095010d6d9156	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	cmake	8c576dc714b640a6ec36bab2e6d5a7e5	eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	git-r3	989af4eb6ad3debdfcccb7cdedf6fd39	kde.org	87399d085fb96bca1ce2041dad8cf834	frameworks.kde.org	eb34833eb257e2a6166193bc8fe43496	python-utils-r1	e45154171a34e8f14a1ea13f5202ce7b	python-any-r1	891415dfe39ad9b41b461f2b86354af0	xdg	3ef49a87c52c8b77c476351195dfe575
-_md5_=a1043cade3d3cf829fb999fd3816cb85
+_md5_=62e5574271250ec3e43674fff9617795
