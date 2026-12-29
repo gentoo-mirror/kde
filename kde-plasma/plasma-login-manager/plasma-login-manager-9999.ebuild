@@ -42,7 +42,8 @@ DEPEND="
 	>=kde-plasma/layer-shell-qt-${KDE_CATV}:6
 	>=kde-plasma/libplasma-${KDE_CATV}:6=
 	>=kde-plasma/plasma-workspace-${KDE_CATV}:6
-	sys-apps/systemd:=[pam]
+	>=sys-apps/systemd-255:=[pam]
+	sys-auth/polkit-qt
 	sys-libs/pam
 	x11-libs/libXau
 "
@@ -112,7 +113,7 @@ src_install() {
 	insinto /etc/plasmalogin.conf.d/
 	doins "${S}"/01gentoo.conf
 
-	newpamd "${FILESDIR}"/plasmalogin.pam plasmalogin
+	newpamd "${FILESDIR}"/plasmalogin.pam-r1 plasmalogin
 	newpamd "${FILESDIR}"/plasmalogin-autologin.pam plasmalogin-autologin
 	newpamd "${FILESDIR}"/plasmalogin-greeter.pam plasmalogin-greeter
 }
